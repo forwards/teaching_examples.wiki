@@ -15,6 +15,11 @@ Examples beyond topics that tend to be more appealing to men, or assume a certai
 - [Gapminder](https://cran.r-project.org/package=gapminder)
 - [Humanitarian data exchange](https://data.humdata.org).
 - [WomenStats](http://www.womanstats.org).
+- [USDA Economic Research Data](https://www.ers.usda.gov/data-products)
+
+### Environmental Data - can be linked to social issues
+
+- [Ambient Air pollution data, via WHO](http://www.who.int/phe/health_topics/outdoorair/databases/cities/en/)
 
 ## People
 
@@ -23,7 +28,7 @@ People that are on forwards teaching team (forwards), have examples to contribut
 ### On Forwards teaching team/added as collaborators
 
 - Isabella Gollini, Di Cook, Jenny Bryan, Andrea Foulkes, Jonathan Godfrey, Joyce Robbins, Hadley Wickham [forwards]. Developing workshops for women and high school girls.
-- Myfanwy Johnston [examples, package]
+- Myfanwy Johnston [examples, package of UC Davis Ecology/Animal Behavior graduate data: pumas, frogs, sturgeon, salmon, birds, primates, more tba]
 - Bob Rudis [package]
 - Vilma Romero [project]
 - Gordon Shotwell [project]
